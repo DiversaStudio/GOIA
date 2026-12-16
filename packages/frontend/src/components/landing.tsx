@@ -9,117 +9,69 @@ type Lang = "es" | "en"
 const copy = {
   es: {
     nav: {
-      cta: "Solicitar demo",
+      cta: "Contáctanos",
+      switchLang: "EN",
+      switchLangLabel: "Read in English",
     },
     hero: {
-      tag: "Infraestructura de gobernanza para una IA transparente",
-      title: "Estructurando la transparencia para la gobernanza de la IA",
+      tag: "Gobernanza de IA · Cumplimiento normativo · Derechos humanos",
+      title: "Entiende qué normas de IA te aplican y cómo cumplirlas",
       description:
-        "Pasamos del diálogo multilateral a la infraestructura multinodal. GOIA integra auditoría, trazabilidad y participación ciudadana representada en los sistemas de IA.",
-      ctaPrimary: "Solicitar demo",
-      ctaSecondary: "Conocer más",
+        "GOIA ayuda a ONG, universidades, organizaciones de sociedad civil y organismos internacionales a identificar las leyes y normas de IA de cada país donde trabajan, aclarar su política de gobernanza y evaluar su cumplimiento, con enfoque de derechos humanos, transparencia y rendición de cuentas.",
+      note: "Mapeo normativo con IA, revisado por personas expertas.",
+      ctaPrimary: "Agenda una conversación",
+      ctaSecondary: "Cómo funciona",
     },
     problem: {
       title: "El problema",
-      lead: "Los sistemas de inteligencia artificial están redefiniendo cómo se toman decisiones en salud, justicia, educación y servicios públicos. Pero esta transformación avanza sin una infraestructura de rendición de cuentas que la sostenga.",
+      lead: "Las organizaciones pequeñas y medianas ya usan IA en su trabajo diario, muchas veces con datos de personas en situación de vulnerabilidad. Saber qué normas deben cumplir y cómo gobernar ese uso no debería depender de poder pagar una consultoría.",
       tensions: [
         {
-          concept: "Opacidad estructural",
-          body: "Las decisiones algorítmicas se producen dentro de sistemas que no fueron diseñados para explicarse a sí mismos. La lógica interna queda oculta no por malicia, sino por arquitectura. Quienes son afectados por estas decisiones no tienen acceso a los criterios que las determinan.",
+          concept: "Herramientas pensadas para el Norte Global",
+          body: "Las herramientas de gobernanza de IA disponibles fueron diseñadas para Estados Unidos, Canadá y Europa. Parten de sus leyes, sus instituciones y sus presupuestos, y no se ajustan a la realidad de las organizaciones latinoamericanas.",
         },
         {
-          concept: "Ausencia de verificación común",
-          body: "No existe un marco compartido que permita contrastar si un sistema de IA cumple con estándares éticos o legales mínimos. Cada organización evalúa sus propios sistemas con sus propios métodos, sin posibilidad de comparación ni validación externa.",
+          concept: "Cumplimiento fuera de alcance",
+          body: "Evaluar el cumplimiento normativo suele requerir consultorías especializadas que las ONG, universidades, organizaciones humanitarias y de sociedad civil no pueden costear. El resultado es que muchas usan IA sin una política clara ni certeza sobre sus obligaciones.",
         },
         {
-          concept: "Participación sin incidencia",
-          body: "Los mecanismos de consulta ciudadana sobre tecnología raramente tienen efecto en el diseño o la operación de los sistemas. La participación se reduce a un trámite formal, desconectado de los procesos reales de decisión.",
+          concept: "Normativa fragmentada por país",
+          body: "Cada país regula la IA, los datos personales y la transparencia de forma distinta, y esas normas cambian. Una organización que trabaja en varios países tiene que reconstruir ese mapa por su cuenta, oficina por oficina.",
+        },
+        {
+          concept: "Dependencia de proveedores que no se pueden auditar",
+          body: "Las organizaciones usan modelos y servicios de IA de terceros que cambian sin aviso y sobre los que tienen poca visibilidad. Responden por el uso de esa tecnología sin poder verificar cómo funciona.",
         },
       ],
     },
-    proposal: {
-      title: "Nuestra propuesta",
+    how: {
+      title: "Cómo funciona",
       description:
-        "GOIA ofrece una plataforma de gobernanza participativa para la IA. Una infraestructura que permite auditar, documentar y supervisar sistemas de inteligencia artificial con participación ciudadana real.",
-      pillars: [
+        "GOIA combina inteligencia artificial con revisión humana. La IA acelera el trabajo de sistematizar normas; las conclusiones las validan personas expertas.",
+      steps: [
         {
           number: "01",
-          title: "Datos",
+          title: "Mapeo normativo por país",
           description:
-            "Registro estructurado de todos los sistemas de IA en uso por entidades públicas y privadas de alto impacto.",
+            "Usamos IA para identificar y sistematizar las leyes y normas sobre IA, datos personales y transparencia de cada país donde trabaja la organización.",
         },
         {
           number: "02",
-          title: "Trazabilidad",
+          title: "Revisión humana experta",
           description:
-            "Seguimiento completo del ciclo de vida de las decisiones algorítmicas, desde el diseño hasta el despliegue.",
+            "Nuestro equipo revisa manualmente todo el mapeo antes de usarlo. Ningún resultado llega a la organización sin pasar por una persona.",
         },
         {
           number: "03",
-          title: "IA",
+          title: "Evaluación de la organización",
           description:
-            "Herramientas de evaluación automática de sesgos, cumplimiento normativo y análisis de impacto.",
+            "Contrastamos cómo usa la organización la IA y qué políticas tiene con las normas que le aplican, para evaluar su nivel de cumplimiento.",
         },
         {
           number: "04",
-          title: "Métricas de confianza",
+          title: "Recomendaciones y política de gobernanza",
           description:
-            "Indicadores públicos y verificables de transparencia, rendición de cuentas y bienestar algorítmico.",
-        },
-      ],
-    },
-    architecture: {
-      title: "Arquitectura Modular",
-      description:
-        "Un marco integral que cubre todos los aspectos del despliegue y la gestión responsable de la IA a través de cuatro componentes específicos.",
-      modules: [
-        {
-          icon: "□",
-          title: "Documentación y trazabilidad de sistemas de IA",
-          description:
-            "Registro completo y estandarizado de todos los sistemas de IA en funcionamiento.",
-          items: [
-            "Registro de auditoría",
-            "Documentación estandarizada",
-            "Trazabilidad de decisiones",
-            "Seguimiento de versiones",
-          ],
-        },
-        {
-          icon: "◎",
-          title: "Auditoría participativa",
-          description:
-            "Mecanismos que permiten la revisión ciudadana y experta de los sistemas de IA.",
-          items: [
-            "Revisión ciudadana",
-            "Auditoría externa",
-            "Informe público",
-            "Comités de supervisión",
-          ],
-        },
-        {
-          icon: "△",
-          title: "Mecanismos de verificación (TMG)",
-          description:
-            "Procesos técnicos para garantizar el cumplimiento de estándares de gobernanza.",
-          items: [
-            "Pruebas de sesgo",
-            "Evaluación de impacto",
-            "Verificación técnica",
-            "Métricas de rendimiento",
-          ],
-        },
-        {
-          icon: "◇",
-          title: "Señales de gobernanza y confianza",
-          description:
-            "Indicadores públicos que miden y comunican el nivel de gobernanza de cada sistema.",
-          items: [
-            "Puntuaciones de confianza",
-            "Indicadores de uso",
-            "Métricas de transparencia",
-            "Alertas de riesgo",
-          ],
+            "Entregamos recomendaciones concretas y ayudamos a aclarar su política de gobernanza de IA, con enfoque de derechos humanos, transparencia y rendición de cuentas.",
         },
       ],
     },
@@ -142,117 +94,69 @@ const copy = {
   },
   en: {
     nav: {
-      cta: "Request demo",
+      cta: "Contact us",
+      switchLang: "ES",
+      switchLangLabel: "Leer en español",
     },
     hero: {
-      tag: "Governance infrastructure for transparent AI",
-      title: "Structuring Transparency for AI Governance",
+      tag: "AI governance · Regulatory compliance · Human rights",
+      title: "Know which AI rules apply to you, and how to meet them",
       description:
-        "We move from multilateral dialogue to multinodal infrastructure. GOIA integrates audit, traceability, and citizen participation represented in AI systems.",
-      ctaPrimary: "Request demo",
-      ctaSecondary: "Learn more",
+        "GOIA helps NGOs, universities, civil society organizations and international agencies identify the AI laws and standards in each country where they operate, clarify their AI governance policy and assess their compliance — grounded in human rights, transparency and accountability.",
+      note: "AI-assisted regulatory mapping, reviewed by human experts.",
+      ctaPrimary: "Book a conversation",
+      ctaSecondary: "How it works",
     },
     problem: {
       title: "The Problem",
-      lead: "Artificial intelligence systems are redefining how decisions are made in healthcare, justice, education, and public services. But this transformation is advancing without an accountability infrastructure to sustain it.",
+      lead: "Small and mid-sized organizations already use AI in their everyday work, often with data about people in vulnerable situations. Knowing which rules apply and how to govern that use shouldn't depend on being able to afford a consultancy.",
       tensions: [
         {
-          concept: "Structural opacity",
-          body: "Algorithmic decisions are produced within systems not designed to explain themselves. The internal logic remains hidden — not by malice, but by architecture. Those affected by these decisions have no access to the criteria that determine them.",
+          concept: "Tools built for the Global North",
+          body: "Existing AI governance tools were designed for the United States, Canada and Europe. They assume those countries' laws, institutions and budgets, and they don't fit the reality of organizations in Latin America.",
         },
         {
-          concept: "Absence of common verification",
-          body: "There is no shared framework that allows checking whether an AI system meets minimum ethical or legal standards. Each organization evaluates its own systems with its own methods, with no possibility of comparison or external validation.",
+          concept: "Compliance out of reach",
+          body: "Assessing regulatory compliance usually means hiring specialized consultants that NGOs, universities, humanitarian and civil society organizations cannot afford. Many end up using AI without a clear policy or any certainty about their obligations.",
         },
         {
-          concept: "Participation without influence",
-          body: "Citizen consultation mechanisms on technology rarely have any effect on the design or operation of systems. Participation is reduced to a formal procedure, disconnected from real decision-making processes.",
+          concept: "Regulation fragmented by country",
+          body: "Every country regulates AI, personal data and transparency differently, and those rules keep changing. An organization working across several countries has to rebuild that map on its own, office by office.",
+        },
+        {
+          concept: "Reliance on providers no one can audit",
+          body: "Organizations rely on third-party AI models and services that change without notice and offer little visibility. They are accountable for how that technology is used, yet have no way to verify how it works.",
         },
       ],
     },
-    proposal: {
-      title: "Our Proposal",
+    how: {
+      title: "How it works",
       description:
-        "GOIA offers a participatory governance platform for AI. An infrastructure that allows auditing, documenting, and supervising AI systems with real citizen participation.",
-      pillars: [
+        "GOIA pairs artificial intelligence with human review. AI speeds up the work of organizing regulations; human experts validate every conclusion.",
+      steps: [
         {
           number: "01",
-          title: "Data",
+          title: "Country-by-country regulatory mapping",
           description:
-            "Structured registry of all AI systems in use by public and high-impact private entities.",
+            "We use AI to identify and organize the laws and standards on AI, personal data and transparency in each country where the organization works.",
         },
         {
           number: "02",
-          title: "Traceability",
+          title: "Expert human review",
           description:
-            "Complete tracking of the lifecycle of algorithmic decisions, from design to deployment.",
+            "Our team manually reviews the entire mapping before it is used. No result reaches an organization without passing through a person.",
         },
         {
           number: "03",
-          title: "AI",
+          title: "Organizational assessment",
           description:
-            "Automatic bias assessment tools, regulatory compliance, and impact analysis.",
+            "We compare how the organization uses AI, and the policies it has in place, against the rules that apply to it, to assess its level of compliance.",
         },
         {
           number: "04",
-          title: "Trust Metrics",
+          title: "Recommendations and governance policy",
           description:
-            "Public and verifiable indicators of transparency, accountability, and algorithmic wellbeing.",
-        },
-      ],
-    },
-    architecture: {
-      title: "Modular Architecture",
-      description:
-        "A comprehensive framework covering all aspects of responsible AI deployment and management through four specific components.",
-      modules: [
-        {
-          icon: "□",
-          title: "AI Systems Documentation & Traceability",
-          description:
-            "Complete and standardized registry of all operating AI systems.",
-          items: [
-            "Audit registry",
-            "Standardized documentation",
-            "Decision traceability",
-            "Version tracking",
-          ],
-        },
-        {
-          icon: "◎",
-          title: "Participatory Audit",
-          description:
-            "Mechanisms enabling citizen and expert review of AI systems.",
-          items: [
-            "Citizen review",
-            "External audit",
-            "Public reporting",
-            "Oversight committees",
-          ],
-        },
-        {
-          icon: "△",
-          title: "Verification Mechanisms (TMG)",
-          description:
-            "Technical processes to ensure compliance with governance standards.",
-          items: [
-            "Bias testing",
-            "Impact assessment",
-            "Technical verification",
-            "Performance metrics",
-          ],
-        },
-        {
-          icon: "◇",
-          title: "Governance & Trust Signals",
-          description:
-            "Public indicators measuring and communicating the governance level of each system.",
-          items: [
-            "Trust scores",
-            "Usage indicators",
-            "Transparency metrics",
-            "Risk alerts",
-          ],
+            "We deliver concrete recommendations and help clarify the organization's AI governance policy, grounded in human rights, transparency and accountability.",
         },
       ],
     },
@@ -275,8 +179,11 @@ const copy = {
   },
 }
 
-export default function LandingPage() {
-  const [lang, setLang] = useState<Lang>("es")
+// Rutas de cada idioma (Next añade el basePath /GOIA automáticamente).
+const homeHref: Record<Lang, string> = { es: "/", en: "/en/" }
+const otherLang: Record<Lang, Lang> = { es: "en", en: "es" }
+
+export default function Landing({ lang }: { lang: Lang }) {
   const [scrolled, setScrolled] = useState(false)
   const t = copy[lang]
 
@@ -298,25 +205,27 @@ export default function LandingPage() {
         }}
       >
         <div className="container mx-auto px-6 flex h-14 items-center justify-between max-w-6xl">
-          <Link href="/" className="text-base font-semibold tracking-widest uppercase" style={{ color: "#E8E2D6", letterSpacing: "0.2em" }}>
+          <Link href={homeHref[lang]} className="text-base font-semibold tracking-widest uppercase" style={{ color: "#E8E2D6", letterSpacing: "0.2em" }}>
             GOIA
           </Link>
 
           <div className="flex items-center gap-4">
-            <button
-              onClick={() => setLang(lang === "es" ? "en" : "es")}
+            <Link
+              href={homeHref[otherLang[lang]]}
+              hrefLang={otherLang[lang]}
+              aria-label={t.nav.switchLangLabel}
               className="text-xs font-medium tracking-wider uppercase px-2 py-1 rounded transition-colors"
               style={{ color: "#A8B89A", border: "1px solid rgba(168,184,154,0.3)" }}
             >
-              {lang === "es" ? "EN" : "ES"}
-            </button>
-            <Link
-              href="/auth/register"
+              {t.nav.switchLang}
+            </Link>
+            <a
+              href="#contact"
               className="text-xs font-medium tracking-wider uppercase px-4 py-2 rounded-sm transition-all hover:opacity-90"
               style={{ backgroundColor: "#6B8C5A", color: "#F2EDE3", letterSpacing: "0.08em" }}
             >
               {t.nav.cta}
-            </Link>
+            </a>
           </div>
         </div>
       </header>
@@ -335,25 +244,28 @@ export default function LandingPage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6" style={{ color: "#1C2419", lineHeight: 1.1 }}>
               {t.hero.title}
             </h1>
-            <p className="text-base leading-relaxed mb-10" style={{ color: "#4A5D42", maxWidth: "42ch" }}>
+            <p className="text-base leading-relaxed mb-4" style={{ color: "#4A5D42", maxWidth: "46ch" }}>
               {t.hero.description}
             </p>
-            <div className="flex flex-col sm:flex-row gap-3">
-              <Link
-                href="/auth/register"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium tracking-wide rounded-sm transition-all hover:opacity-90"
+            <p className="text-sm font-medium mb-10" style={{ color: "#6B8C5A" }}>
+              {t.hero.note}
+            </p>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium tracking-wide rounded-sm transition-all hover:opacity-90"
                 style={{ backgroundColor: "#1F2B1A", color: "#F2EDE3" }}
               >
                 {t.hero.ctaPrimary}
                 <ArrowRight size={16} />
-              </Link>
-              <Link
-                href="#problem"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium tracking-wide rounded-sm transition-all hover:opacity-80"
-                style={{ border: "1px solid #1F2B1A", color: "#1F2B1A", backgroundColor: "transparent" }}
+              </a>
+              <a
+                href="#how"
+                className="inline-flex items-center gap-1 text-sm font-medium tracking-wide transition-opacity hover:opacity-70"
+                style={{ color: "#4A5D42" }}
               >
-                {t.hero.ctaSecondary}
-              </Link>
+                {t.hero.ctaSecondary} <ArrowUpRight size={14} />
+              </a>
             </div>
           </div>
         </div>
@@ -442,79 +354,34 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ── NUESTRA PROPUESTA ──────────────────────────────────────────── */}
-      <section id="proposal" className="py-24 md:py-32" style={{ backgroundColor: "#F2EDE3" }}>
+      {/* ── CÓMO FUNCIONA ─────────────────────────────────────────────── */}
+      <section id="how" className="py-24 md:py-32 scroll-mt-14" style={{ backgroundColor: "#F2EDE3" }}>
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="mb-16 max-w-2xl">
             <h2 className="text-3xl font-bold mb-5" style={{ color: "#1C2419" }}>
-              {t.proposal.title}
+              {t.how.title}
             </h2>
             <p className="text-base leading-relaxed" style={{ color: "#4A5D42" }}>
-              {t.proposal.description}
+              {t.how.description}
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px" style={{ backgroundColor: "#D5CFC4" }}>
-            {t.proposal.pillars.map((pillar, i) => (
-              <div key={i} className="p-8 flex flex-col gap-4" style={{ backgroundColor: "#F2EDE3" }}>
+          <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px" style={{ backgroundColor: "#D5CFC4" }}>
+            {t.how.steps.map((step, i) => (
+              <li key={i} className="p-8 flex flex-col gap-4" style={{ backgroundColor: "#F2EDE3" }}>
                 <span className="text-xs font-mono tracking-widest" style={{ color: "#6B8C5A" }}>
-                  {pillar.number}
+                  {step.number}
+                  {i < t.how.steps.length - 1 && <span aria-hidden="true"> →</span>}
                 </span>
                 <h3 className="text-lg font-semibold" style={{ color: "#1C2419" }}>
-                  {pillar.title}
+                  {step.title}
                 </h3>
                 <p className="text-sm leading-relaxed" style={{ color: "#4A5D42", flex: 1 }}>
-                  {pillar.description}
+                  {step.description}
                 </p>
-              </div>
+              </li>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── ARQUITECTURA MODULAR ───────────────────────────────────────── */}
-      <section id="architecture" className="py-24 md:py-32" style={{ backgroundColor: "#FAFAF7" }}>
-        <div className="container mx-auto px-6 max-w-6xl">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold mb-4" style={{ color: "#1C2419" }}>
-              {t.architecture.title}
-            </h2>
-            <p className="text-base leading-relaxed max-w-2xl mx-auto" style={{ color: "#4A5D42" }}>
-              {t.architecture.description}
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            {t.architecture.modules.map((mod, i) => (
-              <div
-                key={i}
-                className="p-8 rounded-sm border transition-shadow hover:shadow-md"
-                style={{ backgroundColor: "#FFFFFF", borderColor: "#E4DDD2" }}
-              >
-                <div className="flex items-start gap-4 mb-5">
-                  <span className="text-2xl leading-none mt-0.5" style={{ color: "#6B8C5A", fontFamily: "monospace" }}>
-                    {mod.icon}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-semibold mb-2" style={{ color: "#1C2419" }}>
-                      {mod.title}
-                    </h3>
-                    <p className="text-sm leading-relaxed" style={{ color: "#4A5D42" }}>
-                      {mod.description}
-                    </p>
-                  </div>
-                </div>
-                <ul className="grid grid-cols-2 gap-y-2 gap-x-4 pt-5" style={{ borderTop: "1px solid #E4DDD2" }}>
-                  {mod.items.map((item, j) => (
-                    <li key={j} className="flex items-center gap-2 text-xs" style={{ color: "#4A5D42" }}>
-                      <span style={{ color: "#6B8C5A" }}>→</span>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          </ol>
         </div>
       </section>
 
@@ -628,13 +495,14 @@ export default function LandingPage() {
               >
                 Designed and developed with ❤️ by Diversa
               </a>
-              <button
-                onClick={() => setLang(lang === "es" ? "en" : "es")}
+              <Link
+                href={homeHref[otherLang[lang]]}
+                hrefLang={otherLang[lang]}
                 className="text-xs font-medium tracking-wider uppercase px-3 py-1 rounded-sm transition-colors hover:opacity-80"
                 style={{ color: "#7A9469", border: "1px solid rgba(107,140,90,0.25)" }}
               >
-                {lang === "es" ? "Switch to English" : "Cambiar a Español"}
-              </button>
+                {t.nav.switchLangLabel}
+              </Link>
             </div>
           </div>
         </div>
