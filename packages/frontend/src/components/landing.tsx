@@ -75,21 +75,82 @@ const copy = {
         },
       ],
     },
+    usage: {
+      title: "Dónde se ha usado",
+      description:
+        "GOIA ya se ha aplicado con organizaciones de distintos tipos y regiones. Nació en América Latina, pero no se limita a ella.",
+      cases: [
+        {
+          tag: "Organizaciones humanitarias internacionales",
+          body: "Probado con organizaciones humanitarias internacionales. En una de ellas se usó en más de 13 oficinas para aclarar su política de gobernanza de IA y qué leyes cumple en cada país.",
+        },
+        {
+          tag: "Universidad · Ecuador",
+          body: "Probado con una universidad ecuatoriana.",
+        },
+        {
+          tag: "Organización europea",
+          body: "Aplicado fuera de América Latina, con una organización con sede en Europa.",
+        },
+        {
+          tag: "KHIPUx · Quito, 2026",
+          body: "Usado en sesiones prácticas durante KHIPUx.",
+        },
+        {
+          tag: "En curso · Ecuador",
+          body: "Pilotos en curso con organizaciones ecuatorianas.",
+        },
+      ],
+    },
     whyItMatters: {
       title: "Por qué importa",
       description:
-        "La gobernanza de la IA no es un problema técnico. Es un problema de poder: quién decide cómo funcionan los sistemas, quién tiene acceso a esa información y quién puede cuestionarla. Sin infraestructura de rendición de cuentas, la tecnología reproduce y amplifica las asimetrías existentes. GOIA construye la capa de verificación que hace posible la confianza pública en los sistemas de IA.",
+        "La gobernanza de la IA no es solo un problema técnico. Es un problema de poder: quién decide cómo funcionan los sistemas, quién tiene acceso a esa información y quién puede cuestionarla. Si solo las grandes instituciones del Norte Global pueden pagar por entender las reglas, las demás quedan obligadas a acatarlas sin poder discutirlas. GOIA busca que las organizaciones pequeñas tengan las herramientas para gobernar la IA que usan y rendir cuentas sobre ella.",
     },
-    status: {
-      title: "En qué estamos",
+    roadmap: {
+      title: "Hoja de ruta",
+      description: "Del cumplimiento normativo a la auditoría de la cadena de valor de la IA.",
+      stages: [
+        {
+          label: "Hoy",
+          title: "Cumplimiento normativo",
+          description:
+            "Mapeo normativo por país con IA y revisión humana, evaluación de cumplimiento y apoyo para aclarar la política de gobernanza de IA de cada organización.",
+          status: "current",
+        },
+        {
+          label: "Próximo",
+          title: "Pilotos y componentes abiertos",
+          description:
+            "Pilotos en curso con organizaciones en Ecuador y publicación de componentes abiertos, empezando por el mapeo normativo.",
+          status: "upcoming",
+        },
+        {
+          label: "Visión",
+          title: "Auditar la cadena de valor de la IA",
+          description:
+            "Ir más allá del cumplimiento normativo: auditar toda la cadena de valor de la IA que usan las organizaciones: los proveedores, los modelos y los cambios que esos modelos sufren con el tiempo.",
+          status: "future",
+        },
+      ],
+    },
+    openness: {
+      title: "Componentes abiertos",
       description:
-        "Estamos desarrollando un MVP durante la fase de diseño, buscando aliados estratégicos y financiadores. Trabajamos con 7 municipios piloto para construir una infraestructura tecnológica para la gobernanza de la IA.",
-      ctaPrimary: "Solicitar acceso",
-      ctaSecondary: "Ver fases",
+        "Diversa publicará componentes de GOIA como recursos abiertos, empezando por el mapeo normativo por país, para que otras organizaciones puedan usarlos, revisarlos y mejorarlos. La gobernanza de la IA no debería depender de herramientas cerradas.",
+    },
+    contact: {
+      title: "Equipo y contacto",
+      builtBy: "GOIA es desarrollado por",
+      builtByOrg: "Diversa",
+      builtBySuffix: ", una organización ecuatoriana.",
+      body: "¿Quieres usar GOIA en tu organización, sumarte a un piloto o colaborar con el mapeo normativo? Escríbenos.",
+      emailLabel: "Correo",
     },
     footer: {
-      tagline: "Infraestructura de gobernanza para la IA pública",
-      copy: "© 2024 GOIA. Todos los derechos reservados.",
+      tagline: "Gobernanza de IA para organizaciones pequeñas y medianas",
+      copy: "© 2026 GOIA · Diversa. Todos los derechos reservados.",
+      credit: "Desarrollado por Diversa",
     },
   },
   en: {
@@ -108,7 +169,7 @@ const copy = {
       ctaSecondary: "How it works",
     },
     problem: {
-      title: "The Problem",
+      title: "The problem",
       lead: "Small and mid-sized organizations already use AI in their everyday work, often with data about people in vulnerable situations. Knowing which rules apply and how to govern that use shouldn't depend on being able to afford a consultancy.",
       tensions: [
         {
@@ -117,14 +178,14 @@ const copy = {
         },
         {
           concept: "Compliance out of reach",
-          body: "Assessing regulatory compliance usually means hiring specialized consultants that NGOs, universities, humanitarian and civil society organizations cannot afford. Many end up using AI without a clear policy or any certainty about their obligations.",
+          body: "Assessing regulatory compliance usually means hiring specialized consultants — something most NGOs, universities, humanitarian groups and civil society organizations simply can't afford. Many end up using AI without a clear policy or any certainty about their obligations.",
         },
         {
           concept: "Regulation fragmented by country",
           body: "Every country regulates AI, personal data and transparency differently, and those rules keep changing. An organization working across several countries has to rebuild that map on its own, office by office.",
         },
         {
-          concept: "Reliance on providers no one can audit",
+          concept: "Dependence on providers they can't audit",
           body: "Organizations rely on third-party AI models and services that change without notice and offer little visibility. They are accountable for how that technology is used, yet have no way to verify how it works.",
         },
       ],
@@ -160,24 +221,88 @@ const copy = {
         },
       ],
     },
+    usage: {
+      title: "Where it has been used",
+      description:
+        "GOIA has already been applied with different kinds of organizations, in different regions. It was born in Latin America, but it isn't limited to it.",
+      cases: [
+        {
+          tag: "International humanitarian organizations",
+          body: "Tested with international humanitarian organizations. One of them used it across more than 13 offices to clarify its AI governance policy and which laws it complies with in each country.",
+        },
+        {
+          tag: "University · Ecuador",
+          body: "Tested with a university in Ecuador.",
+        },
+        {
+          tag: "European organization",
+          body: "Applied outside Latin America, with an organization based in Europe.",
+        },
+        {
+          tag: "KHIPUx · Quito, 2026",
+          body: "Used in hands-on sessions at KHIPUx.",
+        },
+        {
+          tag: "Ongoing · Ecuador",
+          body: "Pilots currently underway with organizations in Ecuador.",
+        },
+      ],
+    },
     whyItMatters: {
       title: "Why it matters",
       description:
-        "AI governance is not a technical problem. It is a problem of power: who decides how systems work, who has access to that information, and who can question it. Without accountability infrastructure, technology reproduces and amplifies existing asymmetries. GOIA builds the verification layer that makes public trust in AI systems possible.",
+        "AI governance is not just a technical problem. It is a question of power: who decides how systems work, who gets to see that information, and who can challenge it. If only large institutions in the Global North can afford to understand the rules, everyone else is left following them without a say. GOIA aims to give small organizations the tools to govern the AI they use and to be accountable for it.",
     },
-    status: {
-      title: "Where we are",
+    roadmap: {
+      title: "Roadmap",
+      description: "From regulatory compliance to auditing the AI value chain.",
+      stages: [
+        {
+          label: "Today",
+          title: "Regulatory compliance",
+          description:
+            "AI-assisted, human-reviewed regulatory mapping by country, compliance assessment, and support to clarify each organization's AI governance policy.",
+          status: "current",
+        },
+        {
+          label: "Next",
+          title: "Pilots and open components",
+          description:
+            "Ongoing pilots with organizations in Ecuador, and the release of open components, starting with the regulatory mapping.",
+          status: "upcoming",
+        },
+        {
+          label: "Vision",
+          title: "Auditing the AI value chain",
+          description:
+            "Going beyond regulatory compliance to audit the full AI value chain organizations depend on: the providers, the models, and the changes those models go through over time.",
+          status: "future",
+        },
+      ],
+    },
+    openness: {
+      title: "Open components",
       description:
-        "We are developing an MVP during the design phase, seeking strategic allies and funders. We work with 7 pilot municipalities to build a technological infrastructure for AI governance.",
-      ctaPrimary: "Request access",
-      ctaSecondary: "View phases",
+        "Diversa will release parts of GOIA as open resources, starting with the country-by-country regulatory mapping, so other organizations can use, review and improve them. AI governance shouldn't depend on closed tools.",
+    },
+    contact: {
+      title: "Team and contact",
+      builtBy: "GOIA is developed by",
+      builtByOrg: "Diversa",
+      builtBySuffix: ", an organization based in Ecuador.",
+      body: "Want to use GOIA in your organization, join a pilot, or contribute to the regulatory mapping? Get in touch.",
+      emailLabel: "Email",
     },
     footer: {
-      tagline: "Governance infrastructure for public AI",
-      copy: "© 2024 GOIA. All rights reserved.",
+      tagline: "AI governance for small and mid-sized organizations",
+      copy: "© 2026 GOIA · Diversa. All rights reserved.",
+      credit: "Developed by Diversa",
     },
   },
 }
+
+// Correo de contacto público de la landing.
+const CONTACT_EMAIL = "diana@diversa.studio"
 
 // Rutas de cada idioma (Next añade el basePath /GOIA automáticamente).
 const homeHref: Record<Lang, string> = { es: "/", en: "/en/" }
@@ -385,6 +510,39 @@ export default function Landing({ lang }: { lang: Lang }) {
         </div>
       </section>
 
+      {/* ── DÓNDE SE HA USADO ─────────────────────────────────────────── */}
+      {/* TODO: confirmar permiso para nombrar a cada organización.
+          Por ahora se describen solo por tipo, sin nombres (este código es público). */}
+      <section id="usage" className="py-24 md:py-32 scroll-mt-14" style={{ backgroundColor: "#FAFAF7" }}>
+        <div className="container mx-auto px-6 max-w-6xl">
+          <div className="mb-14 max-w-2xl">
+            <h2 className="text-3xl font-bold mb-5" style={{ color: "#1C2419" }}>
+              {t.usage.title}
+            </h2>
+            <p className="text-base leading-relaxed" style={{ color: "#4A5D42" }}>
+              {t.usage.description}
+            </p>
+          </div>
+
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {t.usage.cases.map((c, i) => (
+              <li
+                key={i}
+                className="p-8 rounded-sm border"
+                style={{ backgroundColor: "#FFFFFF", borderColor: "#E4DDD2" }}
+              >
+                <p className="text-xs font-mono tracking-widest uppercase mb-4" style={{ color: "#6B8C5A" }}>
+                  {c.tag}
+                </p>
+                <p className="text-sm leading-relaxed" style={{ color: "#3A4A35" }}>
+                  {c.body}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* ── POR QUÉ IMPORTA ────────────────────────────────────────────── */}
       <section id="why" className="grid md:grid-cols-2 min-h-[60vh]" style={{ backgroundColor: "#0F1A0D" }}>
         {/* Left — abstract visual */}
@@ -430,34 +588,102 @@ export default function Landing({ lang }: { lang: Lang }) {
         </div>
       </section>
 
-      {/* ── EN QUÉ ESTAMOS ─────────────────────────────────────────────── */}
-      <section id="status" className="py-24 md:py-32" style={{ backgroundColor: "#F2EDE3" }}>
+      {/* ── HOJA DE RUTA ───────────────────────────────────────────────── */}
+      <section id="roadmap" className="py-24 md:py-32 scroll-mt-14" style={{ backgroundColor: "#F2EDE3" }}>
+        <div className="container mx-auto px-6 max-w-6xl">
+          <div className="mb-14 max-w-2xl">
+            <h2 className="text-3xl font-bold mb-5" style={{ color: "#1C2419" }}>
+              {t.roadmap.title}
+            </h2>
+            <p className="text-base leading-relaxed" style={{ color: "#4A5D42" }}>
+              {t.roadmap.description}
+            </p>
+          </div>
+
+          <ol className="grid md:grid-cols-3 gap-6">
+            {t.roadmap.stages.map((stage, i) => {
+              const current = stage.status === "current"
+              return (
+                <li
+                  key={i}
+                  className="p-8 rounded-sm border"
+                  style={{
+                    backgroundColor: current ? "#1F2B1A" : "#FFFFFF",
+                    borderColor: current ? "#1F2B1A" : "#E4DDD2",
+                  }}
+                >
+                  <div className="flex items-center gap-3 mb-5">
+                    <span
+                      className="w-2.5 h-2.5 rounded-full flex-shrink-0"
+                      style={{
+                        backgroundColor: current ? "#6B8C5A" : stage.status === "upcoming" ? "rgba(107,140,90,0.5)" : "transparent",
+                        border: "1px solid #6B8C5A",
+                      }}
+                    />
+                    <span className="text-xs font-mono tracking-widest uppercase" style={{ color: current ? "#A8B89A" : "#6B8C5A" }}>
+                      {stage.label}
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-semibold mb-3" style={{ color: current ? "#E8E2D6" : "#1C2419" }}>
+                    {stage.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed" style={{ color: current ? "#A8B89A" : "#4A5D42" }}>
+                    {stage.description}
+                  </p>
+                </li>
+              )
+            })}
+          </ol>
+        </div>
+      </section>
+
+      {/* ── COMPONENTES ABIERTOS ───────────────────────────────────────── */}
+      {/* TODO: definir qué componentes se publicarán y con qué licencia (no afirmar ninguna licencia hasta decidirlo). */}
+      <section id="open" className="py-20 md:py-24 scroll-mt-14" style={{ backgroundColor: "#FAFAF7" }}>
+        <div className="container mx-auto px-6 max-w-6xl">
+          <div className="grid md:grid-cols-[1fr,2fr] gap-6 md:gap-16 items-start">
+            <h2 className="text-3xl font-bold" style={{ color: "#1C2419" }}>
+              {t.openness.title}
+            </h2>
+            <p className="text-base leading-relaxed" style={{ color: "#4A5D42" }}>
+              {t.openness.description}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── EQUIPO Y CONTACTO ──────────────────────────────────────────── */}
+      <section id="contact" className="py-24 md:py-32 scroll-mt-14" style={{ backgroundColor: "#2D3B25" }}>
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-bold mb-6" style={{ color: "#1C2419" }}>
-              {t.status.title}
+            <h2 className="text-3xl font-bold mb-6" style={{ color: "#E8E2D6" }}>
+              {t.contact.title}
             </h2>
-            <p className="text-base leading-relaxed mb-10" style={{ color: "#4A5D42" }}>
-              {t.status.description}
+            <p className="text-base leading-relaxed mb-4" style={{ color: "#C8D8BC" }}>
+              {t.contact.builtBy}{" "}
+              <a
+                href="https://diversa.studio/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:opacity-80"
+                style={{ color: "#E8E2D6" }}
+              >
+                {t.contact.builtByOrg}
+              </a>
+              {t.contact.builtBySuffix}
             </p>
-            <div className="flex flex-col sm:flex-row gap-3">
-              <Link
-                href="/auth/register"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium tracking-wide rounded-sm transition-all hover:opacity-90"
-                style={{ backgroundColor: "#1F2B1A", color: "#F2EDE3" }}
-              >
-                {t.status.ctaPrimary}
-                <ArrowRight size={16} />
-              </Link>
-              <Link
-                href="#"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium tracking-wide rounded-sm transition-all hover:opacity-70"
-                style={{ color: "#4A5D42" }}
-              >
-                {t.status.ctaSecondary}
-                <ArrowUpRight size={16} />
-              </Link>
-            </div>
+            <p className="text-base leading-relaxed mb-10" style={{ color: "#A8B89A" }}>
+              {t.contact.body}
+            </p>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="inline-flex items-center gap-2 px-6 py-3 text-sm font-medium tracking-wide rounded-sm transition-all hover:opacity-90 break-all"
+              style={{ backgroundColor: "#6B8C5A", color: "#F2EDE3" }}
+            >
+              <span className="sr-only">{t.contact.emailLabel}: </span>
+              {CONTACT_EMAIL}
+              <ArrowRight size={16} className="flex-shrink-0" />
+            </a>
           </div>
         </div>
       </section>
@@ -493,7 +719,7 @@ export default function Landing({ lang }: { lang: Lang }) {
                 className="text-xs transition-opacity hover:opacity-100"
                 style={{ color: "rgba(122,148,105,0.6)" }}
               >
-                Designed and developed with ❤️ by Diversa
+                {t.footer.credit}
               </a>
               <Link
                 href={homeHref[otherLang[lang]]}

@@ -3,14 +3,49 @@ import { GeistSans } from "geist/font/sans"
 import { TooltipProvider } from "@/components/ui/tooltip"
 import "../globals.css"
 
-// Metadatos SEO: se alinean con el contenido nuevo en el paso 9.
+const SITE_URL = "https://diversastudio.github.io/GOIA/"
+const title = "GOIA — Gobernanza de IA para organizaciones pequeñas y medianas"
+const description =
+  "GOIA ayuda a ONG, universidades y organizaciones de sociedad civil a entender qué leyes de IA les aplican en cada país, aclarar su política de gobernanza de IA y evaluar su cumplimiento, con enfoque de derechos humanos. Desarrollado por Diversa (Ecuador)."
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "GOIA - AI Governance Platform",
+    default: title,
     template: "%s | GOIA",
   },
-  description: "AI Governance SaaS Platform - Compliance, Privacy, Fairness, and Observability for AI Systems",
-  keywords: ["AI Governance", "Compliance", "Privacy", "Fairness", "EU AI Act", "Audit"],
+  description,
+  keywords: [
+    "gobernanza de IA",
+    "cumplimiento normativo",
+    "regulación de IA",
+    "América Latina",
+    "organizaciones pequeñas",
+    "sociedad civil",
+    "derechos humanos",
+    "rendición de cuentas",
+    "AI governance",
+  ],
+  authors: [{ name: "Diversa", url: "https://diversa.studio/" }],
+  creator: "Diversa",
+  alternates: {
+    canonical: SITE_URL,
+    languages: { es: SITE_URL, en: `${SITE_URL}en/` },
+  },
+  openGraph: {
+    type: "website",
+    locale: "es_419",
+    alternateLocale: ["en_US"],
+    url: SITE_URL,
+    siteName: "GOIA",
+    title,
+    description,
+  },
+  twitter: {
+    card: "summary",
+    title,
+    description,
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
